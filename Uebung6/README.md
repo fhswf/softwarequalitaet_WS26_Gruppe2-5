@@ -1,4 +1,4 @@
-# Übung 6: Code-Qualitätsanalyse mit SonarQube
+# Übung 6: Code-Qualitätsanalyse mit SonarQube (Angepasst, CNStS, MXMR,SNSK,PLRS)
 
 ## Lernziele
 
@@ -34,6 +34,7 @@ In dieser Übung lernen Sie:
      - **Project display name**: `SWQ25_G<Nummer>_T<Nummer>_SonarQube` (z.B. `SWQ25_G4_T1_SonarQube`)
      - **Project key**: (derselbe Name wie oben)
      - **Main branch name**: `main`
+     - Eigenes Projekt URL: https://sonarqube.fh-swf.cloud/dashboard?id=SWQ26_G2-5_SonarQube
    - Klicken Sie auf **"Next"**
    - Wählen Sie "Follows the instance's default"
    - Klicken Sie auf **"Create project"**
@@ -135,9 +136,9 @@ In dieser Übung lernen Sie:
    - Unter **"How can I fix it?"** finden Sie oft Code-Beispiele
 
 **Aufgaben zur Analyse:**
-1. Wie viele Issues wurden insgesamt gefunden? Notieren Sie die Anzahl nach Typ (Bugs, Vulnerabilities, Code Smells).
-2. Welches Issue hat die höchste Severity (Blocker)? Was ist das Problem?
-3. Suchen Sie ein Issue mit Severity "Critical". Lesen Sie "Why is this an issue?" - erklären Sie kurz, warum dies ein Problem ist.
+1. Wie viele Issues wurden insgesamt gefunden? (22) Notieren Sie die Anzahl nach Typ (Bugs, Vulnerabilities, Code Smells). -> 5xSecurity, 9xReliability, 8xMaintainability
+2. Welches Issue hat die höchste Severity (Blocker)? Was ist das Problem? "Add password protection to this database."->When accessing a database, an empty password should be avoided as it introduces a weakness.
+3. Suchen Sie ein Issue mit Severity "Critical". Lesen Sie "Why is this an issue?" - erklären Sie kurz, warum dies ein Problem ist. Ein Issue mit Severity Critical kann nicht gefunden werden. Es stehen Blocker, High, Medium und Low zur Verfuegung. Falls Blocker gemeint ist: Das ist das zuvor angesprochene Datenbankpasswort Problem
 
 ### Schritt 6: Code-Problem provozieren (10 Minuten)
 
@@ -154,11 +155,13 @@ In dieser Übung lernen Sie:
    - **Der Build schlägt fehl** - dies ist gewollt!
    - Klicken Sie auf den fehlgeschlagenen Build
    - Schauen Sie sich die Logs an - wo ist der Fehler?
+   - **Hinweis:** Der Build schlägt fehl, weil das Quality Gate rot ist. Dies bedeutet, dass die Code-Qualität nicht den definierten Standards entspricht.
 
 4. **Ergebnis in SonarQube**
    - Gehen Sie zu SonarQube
    - Das neue Issue sollte nun sichtbar sein
    - Analysieren Sie, welches neue Problem hinzugekommen ist
+   - Es ist wird noch ein Problem gelistet. Remove this commented out code. Dies bezieht sich auf den zuvor auskommentierten Code. Alle vorherigen Probleme sind in diesem run nicht aufgefuehrt.
 
 ### Schritt 7: Problem beheben (5 Minuten)
 
@@ -171,7 +174,7 @@ In dieser Übung lernen Sie:
 
 3. **Build-Erfolg verifizieren**
    - Warten Sie, bis der Build durchläuft (grüner Haken)
-   - Prüfen Sie in SonarQube, dass das Issue verschwunden ist
+   - Prüfen Sie in SonarQube, dass das Issue verschwunden ist -> Check
 
 ### Schritt 8: Security-Issue beheben (15 Minuten)
 

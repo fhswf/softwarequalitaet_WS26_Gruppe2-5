@@ -237,6 +237,8 @@ Beheben Sie nun systematisch alle verbleibenden Issues in SonarQube. Gehen Sie d
    - Erreichen Sie mindestens ein "A" Rating für Reliability und Security
    - Verbessern Sie das Maintainability-Rating
 
+Anmerkung: Coverage ist down auf 0.0%. Ist das Intended?
+
 ---
 
 ## Teil 2: Test Coverage mit Spring PetClinic (Optional)
